@@ -1,0 +1,1 @@
+A website that only uses HTML and CSS. A personalized website for my friend, and the idea was from Advent Day 5!! There is a table in the middle of the page, and you are able to open up the drawers to see the messages I had left behind. There are messages, photos, and links. 

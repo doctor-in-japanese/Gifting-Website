@@ -211,10 +211,10 @@ figcaption {
 }
 
 #right-drawer{
-    top: 20px;
+    top: 10px;
     right: -25px;
     width: 230px;
-    height: 250px;
+    height: 260px;
     padding-left: 30px;
     padding-right: 32px;
     transition: transform 0.6s ease;
